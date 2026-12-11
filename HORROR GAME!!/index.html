@@ -1,14 +1,26 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Silent Place</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <canvas id="gameCanvas"></canvas>
+    <div id="game">
+        <canvas id="gameCanvas"></canvas>
+        <div id="vignette"></div>
+        <div id="fog">
+    <div class="fog-layer"></div>
+    <div class="fog-layer"></div>
+</div>
+        <div id="gameTitle">
+            <h1>THE SILENT PLACE</h1>
+            <p>Some places are better left forgotten.</p>
+            <span>WASD TO MOVE</span>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
